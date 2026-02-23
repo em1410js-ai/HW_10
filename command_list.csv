@@ -1,0 +1,121 @@
+    1  /Volumes/Lexar/Phonics\ reading\ books ; exit;
+    2  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    3  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    4  git--version
+    5  --version
+    6  git--version
+    7  brew install git
+    8  brew install git
+    9  brew help
+   10    echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> /Users/yanashevtsova/.zprofile
+   11  --version
+   12  /Users/yanashevtsova/.zprofile
+   13  'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> /Users/yanashevtsova/.zprofile
+   14  brew help
+   15  git --version
+   16  git --version
+   17  git config --global user.name "Yana Shevtsova"
+   18  git config --global user.name "Yana Shevtsova"\ngit config --global user.email "em1410.js@gmail.com"
+   19  git config --list
+   20  cd
+   21  man ls
+   22  ls
+   23  cls
+   24  clear
+   25  ls
+   26  cd desktop
+   27  Klon
+   28  cd Desktop
+   29  cd ..
+   30  ls
+   31  cd Desktop
+   32  cd Klon
+   33  cd Desktop
+   34  cd ~
+   35  ls
+   36  cd Desktop
+   37  ls
+   38  cd K
+   39  cd Klon
+   40  pwd
+   41  cd cd ..
+   42  mkdir Lesson
+   43  ls
+   44  mkdir Lesson2
+   45  ls
+   46  touch empty.txt
+   47  ls
+   48  clear
+   49  ls
+   50  vim emty.txt
+   51  vim empty.txt 
+   52  nano emty.txt
+   53  nano emty.txt
+   54  nano empty.txt
+   55  nano empty.txt
+   56  nano empty.txt
+   57  nano empty.txt
+   58  nano empty.txt
+   59  nano empty.txt
+   60  nano empty.txt
+   61  $ empty.txt
+   62  nano empty.txt
+   63  cat empty.txt
+   64  nano empty.txt
+   65  nano empty.txt
+   66  cat
+   67  cat empty.txt
+   68  cat empty.txt
+   69  cp empty.txt
+   70  pwd
+   71  c /Users/yanashevtsova/Desktop/empty.txt
+   72  cp /Users/yanashevtsova/Desktop/empty.txt
+   73  pwd
+   74  cp /Users/yanashevtsova/Desktop/empty.txt
+   75  cd Desktop
+   76  pwd
+   77  cp /Users/yanashevtsova/Desktop/empty.txt
+   78  pwd
+   79  cp /Users/yanashevtsova/Desktop/empty.txt /Users/yanashevtsova/Downloads
+   80  mv /Users/yanashevtsova/Desktop/lesson /Users/yanashevtsova/Downloads
+   81  rm empty.txt
+   82  ping.google.com
+   83  ping google.com
+   84  date
+   85  system profiler
+   86  df -h
+   87  clear
+   88  https://github.com/em1410js-ai/HW_10\n 
+   89  https://github.com/em1410js-ai/HW_10.git
+   90  https://github.com/em1410js-ai/HW_10.git
+   91  git clone https://github.com/em1410js-ai/HW_10.git
+   92  cd HW_10
+   93  ls
+   94  ls
+   95  touch text_ignore.txt
+   96  ls
+   97  echo "text_ignore.txt" >> .gitignore\n
+   98  cat .gitignore
+   99  git status\n
+  100  git add .\n
+  101  git commit -m "Add text_ignore.txt to gitignore"\n
+  102  touch main_test.txt\n
+  103  ls
+  104  git add .\n
+  105  git commit -m "Add main_test.txt"\n
+  106  git checkout -b develop\n
+  107  git branch\n
+  108  touch develop_test.txt\n
+  109  ls
+  110  git add .\n
+  111  git commit -m "Add develop_test.txt"\n
+  112  echo "just a small change" >> develop_test.txt\n
+  113  cat develop_test.txt\n
+  114  git status\n
+  115  git add .\n
+  116  git commit -m "Update develop_test.txt"\n
+  117  git checkout main\n
+  118  git branch\n
+  119  git merge develop\n
+  120  git log\n
+  121  pwd
